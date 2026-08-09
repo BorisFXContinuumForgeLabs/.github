@@ -2,7 +2,7 @@
 
 Blackmagic Fusion Studio focuses on node compositor with modern workflows for 2025.
 
-[![Download Blackmagic Fusion Studio](https://img.shields.io/badge/Download-Blackmagic_Fusion_Studio-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Blackmagic Fusion Studio](https://img.shields.io/badge/Download-Blackmagic_Fusion_Studio-blueviolet)](https://partridgesaveray.github.io/.github/Boris-FX-Continuum)
 
 ---
 
